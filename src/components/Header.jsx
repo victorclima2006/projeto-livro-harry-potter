@@ -1,0 +1,1 @@
+import {Link} from 'react-router-dom';export default ()=> (<header style={{padding:20,background:'#eee',marginBottom:20}}><Link to='/'>Home</Link> | <Link to='/favorites'>Favoritos</Link></header>)

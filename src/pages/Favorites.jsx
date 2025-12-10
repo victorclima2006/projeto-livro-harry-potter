@@ -1,0 +1,1 @@
+import {useEffect,useState} from 'react';export default function Favorites(){const[f,setF]=useState([]);useEffect(()=>{setF(JSON.parse(localStorage.getItem('favoriteBooks'))||[])},[]);return(<div><h1>Favoritos</h1><ul>{f.map((b,i)=><li key={i}>Livro {b.number} - {b.originalTitle}</li>)}</ul></div>) }

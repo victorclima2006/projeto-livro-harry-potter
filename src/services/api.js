@@ -1,0 +1,1 @@
+export async function getRandomBook(){return (await fetch('https://potterapi-fedeperin.vercel.app/en/books/random')).json()}
